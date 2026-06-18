@@ -22,7 +22,7 @@ export const faqData = [
   {
     category: "Wallet",
     icon: Wallet,
-    color: "bg-violet-700",
+    color: "bg-red-600",
     questions: [
       { q: "How do I create a wallet?", a: "Your wallet is automatically created when you register an account on E-Rupai. Simply sign up using your email or mobile number and your wallet will be ready to use." },
       { q: "How can I check my coin balance?", a: "Open the Wallet section from the main menu. Your current coin balance, along with recent transaction history, will be displayed on the wallet dashboard." },
@@ -33,7 +33,7 @@ export const faqData = [
   {
     category: "Buying Coins",
     icon: ShoppingCart,
-    color: "bg-green-700",
+    color: "bg-red-600",
     questions: [
       { q: "How do I purchase E-Rupai Coins?", a: "Open your Wallet, tap 'Buy Coins', select the amount you wish to purchase, and complete the payment using your preferred payment method." },
       { q: "Which payment methods are supported?", a: "We support multiple payment methods including UPI, debit/credit cards, net banking, and popular mobile wallets. Available methods may vary by region." },
@@ -43,7 +43,7 @@ export const faqData = [
   {
     category: "Gifts & Rewards",
     icon: Gift,
-    color: "bg-amber-600",
+    color: "bg-red-600",
     questions: [
       { q: "How can I send a gift using E-Rupai Coins?", a: "Navigate to the gifting section, choose a recipient from your contacts, select a gift from the available options, and confirm. The coin amount will be deducted from your wallet." },
       { q: "What happens when a gift is received?", a: "When a user receives a gift, it is converted into reward points or beans that are credited to their wallet. They receive a notification about the gift and can view it in their rewards section." },
@@ -54,7 +54,7 @@ export const faqData = [
   {
     category: "Withdrawals",
     icon: ArrowDownToLine,
-    color: "bg-blue-700",
+    color: "bg-red-600",
     questions: [
       { q: "What is the minimum withdrawal amount?", a: "The minimum withdrawal amount varies based on the withdrawal method selected. Please check the Withdraw section in the app for current minimum limits." },
       { q: "How long does withdrawal processing take?", a: "Withdrawal requests are typically processed within 24-48 hours. Bank transfers may take an additional 1-3 business days depending on your bank." },
@@ -64,7 +64,7 @@ export const faqData = [
   {
     category: "Security",
     icon: ShieldCheck,
-    color: "bg-slate-700",
+    color: "bg-red-600",
     questions: [
       { q: "How is my wallet protected?", a: "Your wallet is protected with multiple layers of security including encrypted transactions, two-factor authentication, and secure session management. All financial data is stored using industry-standard encryption." },
       { q: "What happens if I forget my password?", a: "You can reset your password using the 'Forgot Password' option on the login screen. A verification code will be sent to your registered email or phone number to complete the reset." },

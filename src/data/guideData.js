@@ -36,7 +36,7 @@ export const guideSteps = [
     number: 2,
     title: "Add Coins",
     icon: Coins,
-    color: "bg-violet-700",
+    color: "bg-red-600",
     description: "Purchase E-Rupai Coins to start gifting and transacting.",
     substeps: [
       { icon: Wallet, text: "Open your Wallet from the main menu" },
@@ -49,7 +49,7 @@ export const guideSteps = [
     number: 3,
     title: "Send a Gift",
     icon: Gift,
-    color: "bg-green-700",
+    color: "bg-red-600",
     description: "Use your coins to send gifts to friends and family.",
     substeps: [
       { icon: Users, text: "Choose a recipient from your contacts" },
@@ -61,7 +61,7 @@ export const guideSteps = [
     number: 4,
     title: "Receive Rewards",
     icon: Trophy,
-    color: "bg-amber-600",
+    color: "bg-red-600",
     description: "Recipients earn reward points from gifts they receive.",
     substeps: [
       { icon: Gift, text: "Recipient receives the gift notification" },
@@ -73,7 +73,7 @@ export const guideSteps = [
     number: 5,
     title: "Withdraw Earnings",
     icon: Banknote,
-    color: "bg-blue-700",
+    color: "bg-red-600",
     description: "Convert your accumulated rewards into real cash.",
     substeps: [
       { icon: ArrowDownToLine, text: "Open the Withdraw section in your wallet" },

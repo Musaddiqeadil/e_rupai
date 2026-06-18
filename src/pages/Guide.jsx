@@ -30,7 +30,7 @@ const Guide = () => {
                       <sub.icon size={16} className="text-red-600" />
                     </div>
                     <div className="flex items-center gap-2 pt-1.5">
-                      <span className="text-xs font-bold text-gray-400">{idx + 1}.</span>
+                      <span className="text-xs font-bold text-gray-500">{idx + 1}.</span>
                       <p className="text-sm text-gray-900">{sub.text}</p>
                     </div>
                   </div>

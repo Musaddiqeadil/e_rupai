@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { HelpCircle, BookOpen, FileText, Menu, X } from "lucide-react";
+import { HelpCircle, BookOpen, FileText, Gamepad2, Menu, X } from "lucide-react";
 
 const navItems = [
-  { label: "FAQ", path: "/", icon: HelpCircle, color: "text-amber-500" },
-  { label: "Guide", path: "/guide", icon: BookOpen, color: "text-green-600" },
-  { label: "Terms & Conditions", path: "/terms", icon: FileText, color: "text-blue-600" },
+  { label: "Gaming", path: "/", icon: Gamepad2, color: "text-red-600" },
+  { label: "FAQ", path: "/faq", icon: HelpCircle, color: "text-red-600" },
+  { label: "Guide", path: "/guide", icon: BookOpen, color: "text-red-600" },
+  { label: "Terms & Conditions", path: "/terms", icon: FileText, color: "text-red-600" },
 ];
 
 const Navbar = () => {

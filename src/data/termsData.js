@@ -22,7 +22,7 @@ export const termsSections = [
   {
     title: "E-Rupai Coins",
     icon: Coins,
-    color: "bg-violet-700",
+    color: "bg-red-600",
     points: [
       "E-Rupai Coins are digital platform rewards/assets and do not constitute real currency or cryptocurrency.",
       "Coin values and conversion rates are determined by the platform and may change without prior notice.",
@@ -33,7 +33,7 @@ export const termsSections = [
   {
     title: "Transactions",
     icon: ArrowRightLeft,
-    color: "bg-green-700",
+    color: "bg-red-600",
     points: [
       "Users are responsible for verifying recipient details before initiating any transfer or gift.",
       "Completed gift transfers cannot be reversed or refunded.",
@@ -44,7 +44,7 @@ export const termsSections = [
   {
     title: "Withdrawals",
     icon: ArrowDownToLine,
-    color: "bg-blue-700",
+    color: "bg-red-600",
     points: [
       "All withdrawal requests are subject to platform verification and approval.",
       "Processing times may vary depending on the selected withdrawal method and banking partners.",
@@ -55,7 +55,7 @@ export const termsSections = [
   {
     title: "Prohibited Activities",
     icon: Ban,
-    color: "bg-amber-600",
+    color: "bg-red-600",
     points: [
       "Creating fake or duplicate accounts is strictly prohibited.",
       "Engaging in fraudulent transactions or manipulation of the reward system.",
@@ -67,7 +67,7 @@ export const termsSections = [
   {
     title: "Platform Rights",
     icon: Building,
-    color: "bg-slate-700",
+    color: "bg-red-600",
     points: [
       "E-Rupai reserves the right to modify features, fees, conversion rates, and policies at any time.",
       "Accounts found violating these terms may be restricted, suspended, or permanently terminated.",

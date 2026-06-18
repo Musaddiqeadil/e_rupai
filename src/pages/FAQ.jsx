@@ -14,7 +14,7 @@ const AccordionItem = ({ question, answer }) => {
         <span className="text-sm font-medium text-gray-900 pr-4">{question}</span>
         <ChevronDown
           size={18}
-          className={`text-gray-400 shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+          className={`text-gray-500 shrink-0 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
         />
       </button>
       {open && (

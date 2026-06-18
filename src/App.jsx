@@ -4,6 +4,7 @@ import Navbar from "./components/layout/Navbar";
 import FAQ from "./pages/FAQ";
 import Guide from "./pages/Guide";
 import Terms from "./pages/Terms";
+import Gaming from "./pages/Gaming";
 
 const App = () => {
   return (
@@ -12,7 +13,8 @@ const App = () => {
         <Header />
         <Navbar />
         <Routes>
-          <Route path="/" element={<FAQ />} />
+          <Route path="/" element={<Gaming />} />
+          <Route path="/faq" element={<FAQ />} />
           <Route path="/guide" element={<Guide />} />
           <Route path="/terms" element={<Terms />} />
         </Routes>
